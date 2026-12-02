@@ -11,11 +11,19 @@ body{
     header{ /* Propriedades de Header*/
         padding: 20px; /* relleno interior*/
         border-bottom: 2px solid #38bdf8;
+        justify-content: space-between;
         h1{
             span{
                     color: #38bdf8;
             }
         }
+        ul{
+            display: flex;
+            gap: 20px;
+            list-style: none;
+                    
+        }
+
     }
 
 }
